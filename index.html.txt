@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regras e Normas - QClor Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f1f5f9;
+            scroll-behavior: smooth;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 1);
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        .sidebar-link-active {
+            background-color: #eff6ff;
+            color: #1e40af;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .scroll-offset {
+            scroll-margin-top: 100px;
+        }
+
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(to right, #e2e8f0, transparent);
+            margin: 2rem 0;
+        }
+
+        @media (max-width: 1024px) {
+            .scroll-offset { scroll-margin-top: 120px; }
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <!-- Mobile Header -->
+    <header class="lg:hidden fixed top-0 w-full bg-blue-900 text-white shadow-lg z-50 px-6 py-4 flex justify-between items-center">
+        <span class="font-extrabold tracking-tight text-xl uppercase">QClor <span class="text-blue-400">Pro</span></span>
+        <button id="mobile-menu-btn" class="p-2 bg-blue-800 rounded-lg">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+        </button>
+    </header>
+
+    <div class="flex min-h-screen">
+        <!-- Sidebar Navigation -->
+        <aside id="sidebar" class="fixed top-0 left-0 h-full w-72 bg-white border-r border-slate-200 z-50 transform -translate-x-full lg:translate-x-0 transition-transform duration-300 overflow-y-auto">
+            <div class="p-8">
+                <div class="mb-10">
+                    <span class="text-2xl font-black text-blue-900 tracking-tighter italic">QCLOR PRO</span>
+                    <p class="text-[10px] uppercase tracking-[0.2em] font-bold text-slate-400 mt-1">Comunidade de Especialistas</p>
+                </div>
+                <nav id="nav-links" class="space-y-1">
+                    <!-- Links gerados via JS -->
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Overlay for mobile -->
+        <div id="sidebar-overlay" class="fixed inset-0 bg-slate-900/50 z-40 hidden lg:hidden"></div>
+
+        <!-- Main Content -->
+        <main class="flex-1 lg:ml-72 p-6 md:p-12 pt-28 lg:pt-12">
+            <div class="max-w-4xl mx-auto">
+                
+                <!-- Hero -->
+                <div class="mb-12 rounded-[2rem] bg-slate-900 p-8 md:p-16 text-white shadow-2xl relative overflow-hidden">
+                    <div class="relative z-10">
+                        <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight">📘 REGRAS E NORMAS DE PARTICIPAÇÃO</h1>
+                        <div class="flex items-center gap-4">
+                            <div class="h-1 w-20 bg-blue-500"></div>
+                            <p class="text-blue-200 font-bold uppercase tracking-widest text-sm">Versão Integrada 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Propósito -->
+                <section id="proposito" class="scroll-offset mb-16">
+                    <h2 class="text-2xl font-black text-blue-900 mb-6 flex items-center gap-3">
+                        🎯 Propósito da Comunidade
+                    </h2>
+                    <div class="glass-card rounded-2xl p-8 border-l-8 border-blue-600">
+                        <p class="text-lg text-slate-700 leading-relaxed">
+                            A Comunidade QClor Pro é um espaço oficial criado pela Q Clor para educar, engajar e reconhecer piscineiros que se destacam pelo conhecimento técnico e pela paixão em cuidar de piscinas com qualidade.
+                        </p>
+                        <p class="mt-4 text-lg font-bold text-blue-900">
+                            Nosso objetivo é transformar piscineiros em especialistas e defensores da marca, compartilhando conhecimento, experiências e conquistas.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- 1. Funcionamento Geral -->
+                <section id="funcionamento" class="scroll-offset mb-16">
+                    <h2 class="text-2xl font-black text-blue-900 mb-6">⚙️ 1. Funcionamento Geral</h2>
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="glass-card p-6 rounded-2xl">
+                            <h4 class="font-bold text-slate-500 text-xs uppercase mb-2">📍 Plataforma</h4>
+                            <p class="font-bold">Canal oficial: <span class="text-blue-600">Grupo de WhatsApp</span></p>
+                            <p class="text-sm">Nome: QClor Pro – Comunidade de Especialistas</p>
+                        </div>
+                        <div class="glass-card p-6 rounded-2xl">
+                            <h4 class="font-bold text-slate-500 text-xs uppercase mb-2">👤 Público</h4>
+                            <p class="font-bold">Piscineiros Profissionais</p>
+                            <p class="text-sm">Autônomos, técnicos e prestadores de serviço.</p>
+                        </div>
+                    </div>
+
+                    <h3 class="font-black text-slate-800 mb-4">🗓️ Fluxo Semanal de Conteúdo</h3>
+                    <div class="overflow-x-auto rounded-2xl border border-slate-200 mb-4">
+                        <table class="w-full text-left bg-white">
+                            <thead class="bg-slate-50 border-b border-slate-200">
+                                <tr>
+                                    <th class="p-4 font-bold text-slate-600">Dia</th>
+                                    <th class="p-4 font-bold text-slate-600">Atividade</th>
+                                    <th class="p-4 font-bold text-slate-600">Tipo de Conteúdo</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                <tr><td class="p-4 font-bold">Segunda</td><td class="p-4 italic">Agenda da Semana</td><td class="p-4">Card informativo</td></tr>
+                                <tr><td class="p-4 font-bold">Quarta</td><td class="p-4 italic">Dica Rápida + Enquete</td><td class="p-4 text-blue-600 font-medium">Clorito / Moises Rodrigues</td></tr>
+                                <tr><td class="p-4 font-bold">Sexta</td><td class="p-4 italic">Caso de Sucesso</td><td class="p-4">Post validado + imagem do piscineiro</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="p-4 bg-amber-50 rounded-xl border border-amber-200 text-amber-800 text-sm font-medium mb-6">
+                        ⚠️ <strong>Observação:</strong> Conteúdos e dias da semana podem sofrer alterações conforme necessidade estratégica ou planejamento de conteúdo.
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-4 bg-blue-50 rounded-xl border border-blue-100 text-sm">
+                            <span class="font-bold">Mensal:</span> Live/Webinar (35min) com Certificado + Selo.
+                        </div>
+                        <div class="p-4 bg-blue-900 text-white rounded-xl text-sm">
+                            <span class="font-bold">Trimestral:</span> Seleção de Embaixadores (Ranking consolidado).
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 2. Regras de Participação -->
+                <section id="regras" class="scroll-offset mb-16">
+                    <h2 class="text-2xl font-black text-blue-900 mb-6">💬 2. Regras de Participação</h2>
+                    <div class="glass-card rounded-2xl p-8">
+                        <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">🧭 Comportamento</h3>
+                        <ul class="space-y-4 text-slate-600 leading-relaxed">
+                            <li class="flex gap-3"><span class="text-green-500">✔</span> Manter o <strong>respeito</strong> e o espírito <strong>colaborativo</strong>.</li>
+                            <li class="flex gap-3"><span class="text-red-500">✖</span> É <strong>proibido</strong> postar conteúdo de outras marcas, vendas pessoais ou mensagens fora do tema "piscinas e produtos QClor".</li>
+                            <li class="flex gap-3"><span class="text-amber-500">⚠</span> Discussões ofensivas ou desrespeitosas resultarão em advertência e possível remoção do grupo.</li>
+                        </ul>
+
+                        <div class="section-divider"></div>
+
+                        <h3 class="font-bold text-slate-800 mb-6">🧰 Participação e Engajamento (Pontuação)</h3>
+                        <p class="text-sm text-slate-500 mb-6 italic">Cada interação conta pontos para o Ranking Semanal, conforme a tabela abaixo:</p>
+                        
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-8">
+                            <div class="p-4 border border-slate-100 rounded-xl bg-slate-50 text-center">
+                                <p class="text-xs font-bold text-slate-400 uppercase mb-1">Enquete</p>
+                                <p class="text-xl font-black text-blue-600">1 pt</p>
+                            </div>
+                            <div class="p-4 border border-slate-100 rounded-xl bg-slate-50 text-center">
+                                <p class="text-xs font-bold text-slate-400 uppercase mb-1">Resp. Aberta</p>
+                                <p class="text-xl font-black text-blue-600">3 pts</p>
+                            </div>
+                            <div class="p-4 border border-slate-100 rounded-xl bg-slate-50 text-center">
+                                <p class="text-xs font-bold text-slate-400 uppercase mb-1">Clique Link</p>
+                                <p class="text-xl font-black text-blue-600">5 pts</p>
+                            </div>
+                            <div class="p-4 border border-slate-100 rounded-xl bg-slate-50 text-center">
+                                <p class="text-xs font-bold text-slate-400 uppercase mb-1">Reação (Emoji)</p>
+                                <p class="text-xl font-black text-blue-600">2 pts</p>
+                            </div>
+                            <div class="p-4 border border-blue-200 rounded-xl bg-blue-50 text-center shadow-sm">
+                                <p class="text-xs font-bold text-blue-400 uppercase mb-1">Curso/Evento</p>
+                                <p class="text-xl font-black text-blue-700">10 pts</p>
+                            </div>
+                            <div class="p-4 border border-blue-200 rounded-xl bg-blue-50 text-center shadow-sm">
+                                <p class="text-xs font-bold text-blue-400 uppercase mb-1">Foto/Vídeo</p>
+                                <p class="text-xl font-black text-blue-700">8 pts</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-amber-50 p-4 rounded-xl border border-amber-100 text-sm text-amber-800">
+                            <strong>Engajamento válido:</strong> interações feitas até 24h após a postagem. Após esse prazo, não pontua no ranking mensal, mas pode ser analisado como extra. Casos de Sucesso postados pelos próprios piscineiros também pontuam (pontuação especial definida pela moderação).
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. Brindes e Reconhecimento -->
+                <section id="brindes" class="scroll-offset mb-16">
+                    <h2 class="text-2xl font-black text-blue-900 mb-6">🏆 3. Regras para Brindes e Reconhecimento</h2>
+                    <div class="glass-card rounded-2xl p-8 mb-6">
+                        <h3 class="font-bold text-slate-800 mb-6">🎁 Kits e Brindes</h3>
+                        <div class="space-y-4 mb-6">
+                            <div class="flex items-center gap-4 p-4 border border-slate-100 rounded-xl hover:bg-slate-50 transition">
+                                <span class="w-12 h-12 flex items-center justify-center bg-blue-100 rounded-full text-xl font-black text-blue-600">01</span>
+                                <div><p class="font-bold">Top 3 da Semana</p><p class="text-sm text-slate-500">Recebem <strong>Kit Simples</strong> (1kg + 1L) enviado na semana seguinte.</p></div>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 border border-slate-100 rounded-xl hover:bg-slate-50 transition">
+                                <span class="w-12 h-12 flex items-center justify-center bg-yellow-100 rounded-full text-xl font-black text-yellow-600">02</span>
+                                <div><p class="font-bold">Top 3 do Mês</p><p class="text-sm text-slate-500">Recebem <strong>Kit Premium</strong> (produtos + boné, camiseta, squeeze).</p></div>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 border border-slate-100 rounded-xl hover:bg-slate-50 transition">
+                                <span class="w-12 h-12 flex items-center justify-center bg-green-100 rounded-full text-xl font-black text-green-600">03</span>
+                                <div><p class="font-bold">Casos de Sucesso</p><p class="text-sm text-slate-500">Caso vencedor leva <strong>Kit Especial</strong>.</p></div>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 border border-slate-100 rounded-xl hover:bg-slate-50 transition">
+                                <span class="w-12 h-12 flex items-center justify-center bg-purple-100 rounded-full text-xl font-black text-purple-600">04</span>
+                                <div><p class="font-bold">Embaixadores Trimestrais</p><p class="text-sm text-slate-500">Recebem <strong>Selo Digital + Treinamento Exclusivo + Kit Diferenciado</strong>.</p></div>
+                            </div>
+                        </div>
+
+                        <div class="p-4 bg-amber-50 rounded-xl border border-amber-200 text-amber-800 text-sm font-medium mb-8">
+                            ⚠️ <strong>Observação:</strong> O calendário da premiação pode sofrer alteração devido a estoque ou planejamento de conteúdo.
+                        </div>
+
+                        <div class="section-divider"></div>
+
+                        <h3 class="font-bold text-slate-800 mb-4">📦 Entrega dos Brindes</h3>
+                        <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+                            A logística será feita pela equipe interna QClor em conjunto com o setor de produção e financeiro, garantindo o controle de estoque, planejamento de envios semanais, confirmação de endereço e registro interno. A entrega ocorre via Correios ou transportadora.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- 4. Benefícios Extras -->
+                <section id="beneficios" class="scroll-offset mb-16">
+                    <h2 class="text-2xl font-black text-blue-900 mb-6">💡 4. Benefícios Extras</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="glass-card p-6 rounded-2xl flex gap-4">
+                            <span class="text-2xl">🎓</span>
+                            <p class="text-sm font-bold">Certificado digital de participação nas Lives/Webinars.</p>
+                        </div>
+                        <div class="glass-card p-6 rounded-2xl flex gap-4">
+                            <span class="text-2xl">🛡️</span>
+                            <p class="text-sm font-bold">Selo QClor Pro para postagens e perfis profissionais.</p>
+                        </div>
+                        <div class="glass-card p-6 rounded-2xl flex gap-4">
+                            <span class="text-2xl">🚀</span>
+                            <p class="text-sm font-bold">Acesso antecipado a lançamentos e treinamentos.</p>
+                        </div>
+                        <div class="glass-card p-6 rounded-2xl flex gap-4">
+                            <span class="text-2xl">📱</span>
+                            <p class="text-sm font-bold">Destaque nas redes sociais oficiais QClor.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 5. Embaixador -->
+                <section id="embaixador" class="scroll-offset mb-16">
+                    <div class="flex justify-between items-center mb-6">
+                        <h2 class="text-2xl font-black text-blue-900">🔒 5. Critérios para Tornar-se Embaixador QClor</h2>
+                    </div>
+                    <div class="bg-blue-900 text-white rounded-[2rem] p-8 md:p-12 shadow-xl">
+                        <div class="mb-8 p-4 bg-blue-800/50 rounded-xl border border-blue-700/50 text-blue-200 text-sm">
+                            ℹ️ Esta categoria está estritamente alinhada com a <strong>política de marca</strong> da QClor, priorizando a qualidade e a reputação técnica.
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-10">
+                            <div>
+                                <h4 class="font-black text-blue-400 uppercase tracking-widest text-xs mb-6">Critérios de Seleção</h4>
+                                <ul class="space-y-3 text-sm">
+                                    <li class="flex items-start gap-2"><span class="text-blue-400">•</span> Participar ativamente das ações mensais.</li>
+                                    <li class="flex items-start gap-2"><span class="text-blue-400">•</span> Compartilhar ao menos 1 caso de sucesso validado.</li>
+                                    <li class="flex items-start gap-2"><span class="text-blue-400">•</span> Ser referência técnica e positiva na comunidade.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-blue-400 uppercase tracking-widest text-xs mb-6">🎖️ Benefícios do Embaixador</h4>
+                                <ul class="space-y-3 text-sm">
+                                    <li>• Grupo fechado com equipe técnica.</li>
+                                    <li>• Treinamentos e certificações exclusivas.</li>
+                                    <li>• Divulgação oficial como “Piscineiro QClor Pro”.</li>
+                                    <li>• Kits diferenciados e lançamentos antecipados.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 6. Gestão e Moderação -->
+                <section id="gestao" class="scroll-offset mb-16">
+                    <h2 class="text-2xl font-black text-blue-900 mb-6">🔄 6. Gestão e Moderação</h2>
+                    <div class="overflow-x-auto rounded-2xl border border-slate-200">
+                        <table class="w-full text-left bg-white text-sm">
+                            <thead class="bg-slate-50 border-b border-slate-200">
+                                <tr>
+                                    <th class="p-4 font-bold">Função</th>
+                                    <th class="p-4 font-bold">Responsável</th>
+                                    <th class="p-4 font-bold">Atribuições</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                <tr><td class="p-4 font-bold">Conteúdo e criação</td><td class="p-4">Marketing interno</td><td class="p-4 text-slate-500 italic">Produz vídeos, cards, posts e lives</td></tr>
+                                <tr><td class="p-4 font-bold">Design e tráfego</td><td class="p-4">Agência parceira</td><td class="p-4 text-slate-500 italic">Apoio em criativos e captação</td></tr>
+                                <tr><td class="p-4 font-bold">Moderação</td><td class="p-4 text-blue-600 font-black">Emille</td><td class="p-4 text-slate-500 italic">Organização do grupo, ranking, validação de envios</td></tr>
+                                <tr><td class="p-4 font-bold">Técnico</td><td class="p-4 text-blue-600 font-black">Moises Rodrigues</td><td class="p-4 text-slate-500 italic">Conduz lives, cria dicas e interações técnicas</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- 7. Penalidades -->
+                <section id="penalidades" class="scroll-offset mb-16">
+                    <h2 class="text-2xl font-black text-blue-900 mb-6">🧩 7. Penalidades</h2>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="p-6 bg-white border border-slate-200 rounded-2xl">
+                            <p class="font-bold mb-2">Conteúdo fora do tema</p>
+                            <p class="text-xs text-amber-600 font-bold uppercase">Ação: Aviso Privado</p>
+                            <p class="text-[10px] text-slate-400 mt-2">Reincidência gera remoção.</p>
+                        </div>
+                        <div class="p-6 bg-red-50 border border-red-100 rounded-2xl">
+                            <p class="font-bold mb-2 text-red-900">Linguagem ofensiva</p>
+                            <p class="text-xs text-red-600 font-bold uppercase">Ação: Banimento Imediato</p>
+                        </div>
+                        <div class="p-6 bg-white border border-slate-200 rounded-2xl">
+                            <p class="font-bold mb-2">Fraude em interações</p>
+                            <p class="text-xs text-slate-600 font-bold uppercase">Ação: Desclassificação</p>
+                            <p class="text-[10px] text-slate-400 mt-2">Spam ou respostas duplicadas.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Jurídico e Elegibilidade (PONTOS 8 A 12 - INTEGRADOS) -->
+                <section id="termos" class="scroll-offset mb-16 space-y-8">
+                    <div class="glass-card rounded-2xl p-8">
+                        <h2 class="text-xl font-black text-blue-900 mb-6">📌 8. Termos de Uso e Direitos da QClor</h2>
+                        <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+                            <p><strong>8.1. Uso de Imagem e Conteúdo:</strong> Ao participar da Comunidade QClor Pro, o participante autoriza a QClor a utilizar fotos, vídeos, depoimentos e casos de sucesso enviados no grupo em comunicações digitais e redes sociais, sempre com crédito ao autor. A edição será apenas para adequação de formato, sem alterar o contexto.</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-8">
+                        <h2 class="text-xl font-black text-blue-900 mb-6">👤 9. Critérios de Elegibilidade</h2>
+                        <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+                            <p>A participação é voluntária e gratuita, restrita a profissionais que atuem diretamente com <strong>manutenção, limpeza ou tratamento de piscinas</strong>. A QClor se reserva o direito de suspender participantes que não se enquadrem ou tenham conduta incompatível.</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-8">
+                        <h2 class="text-xl font-black text-blue-900 mb-6">📦 10. Entrega de Brindes e Imprevistos</h2>
+                        <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+                            <ul class="list-disc list-inside space-y-2">
+                                <li>Envio mediante dados confirmados. Sem resposta em <strong>7 dias úteis</strong>, o prêmio passa para o próximo.</li>
+                                <li>A QClor não se responsabiliza por extravios ou atrasos dos Correios/Transportadora.</li>
+                                <li>Brindes não possuem valor monetário e não podem ser convertidos em dinheiro.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="glass-card rounded-2xl p-6">
+                            <h2 class="text-lg font-black text-blue-900 mb-4">🧾 11. Alterações</h2>
+                            <p class="text-xs text-slate-600">A QClor pode alterar regras ou encerrar a comunidade a qualquer momento mediante aviso prévio.</p>
+                        </div>
+                        <div class="glass-card rounded-2xl p-6">
+                            <h2 class="text-lg font-black text-blue-900 mb-4">🧠 12. Privacidade</h2>
+                            <p class="text-xs text-slate-600">Dados usados apenas para comunicação, envio de brindes e desempenho. Sem compartilhamento externo.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Suporte -->
+                <section id="contato" class="scroll-offset mb-16 bg-blue-600 rounded-[2rem] p-8 md:p-16 text-white text-center shadow-2xl">
+                    <h2 class="text-3xl font-black mb-4">📞 Suporte à Comunidade</h2>
+                    <p class="text-blue-100 mb-8 max-w-md mx-auto italic">Fale com o Gestor da Comunidade (Emille), ponto de contato principal para dúvidas técnicas e ranking.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="tel:+557182467949" class="bg-white text-blue-600 px-8 py-4 rounded-2xl font-black hover:scale-105 transition">+55 71 8246-7949</a>
+                        <a href="https://w.app/qclor" target="_blank" class="bg-green-500 text-white px-8 py-4 rounded-2xl font-black hover:scale-105 transition shadow-xl shadow-green-900/20">Abrir WhatsApp</a>
+                    </div>
+                </section>
+
+                <!-- Ciclo Final -->
+                <div class="text-center p-12 border-2 border-dashed border-slate-200 rounded-[2.5rem]">
+                    <h4 class="text-xs uppercase font-black text-slate-400 tracking-[0.3em] mb-8">🗝️ Resumo Visual do Ciclo</h4>
+                    <div class="flex flex-wrap justify-center items-center gap-4 text-[10px] md:text-xs font-bold text-blue-900 uppercase">
+                        <span>Entra</span>
+                        <span class="text-slate-300">→</span>
+                        <span>Aprende</span>
+                        <span class="text-slate-300">→</span>
+                        <span>Interage</span>
+                        <span class="text-slate-300">→</span>
+                        <span>Ganha Kits</span>
+                        <span class="text-slate-300">→</span>
+                        <span>Visibilidade</span>
+                        <span class="text-slate-300">→</span>
+                        <span class="bg-blue-900 text-white px-3 py-1 rounded">Embaixador</span>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <footer class="lg:ml-72 p-10 bg-white border-t border-slate-200 text-center">
+        <p class="text-slate-400 text-sm">© 2024 <span class="font-bold text-blue-900 uppercase">Q Clor</span>. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        const navData = [
+            { id: 'proposito', title: '🎯 Propósito' },
+            { id: 'funcionamento', title: '⚙️ 1. Funcionamento' },
+            { id: 'regras', title: '💬 2. Regras & Pontos' },
+            { id: 'brindes', title: '🏆 3. Brindes' },
+            { id: 'beneficios', title: '💡 4. Benefícios' },
+            { id: 'embaixador', title: '🔒 5. Embaixador' },
+            { id: 'gestao', title: '🔄 6. Gestão' },
+            { id: 'penalidades', title: '🧩 7. Penalidades' },
+            { id: 'termos', title: '📌 8-12. Termos Legais' },
+            { id: 'contato', title: '📞 Suporte' }
+        ];
+
+        function renderNav() {
+            const nav = document.getElementById('nav-links');
+            navData.forEach(item => {
+                const link = document.createElement('a');
+                link.href = `#${item.id}`;
+                link.className = "sidebar-link block px-4 py-3 rounded-xl text-slate-500 font-bold text-sm hover:bg-slate-50 transition-all mb-1";
+                link.innerText = item.title;
+                link.onclick = (e) => {
+                    e.preventDefault();
+                    document.getElementById(item.id).scrollIntoView({ behavior: 'smooth' });
+                    closeMobileMenu();
+                };
+                nav.appendChild(link);
+            });
+        }
+
+        function closeMobileMenu() {
+            document.getElementById('sidebar').classList.add('-translate-x-full');
+            document.getElementById('sidebar-overlay').classList.add('hidden');
+        }
+
+        document.getElementById('mobile-menu-btn').onclick = () => {
+            document.getElementById('sidebar').classList.toggle('-translate-x-full');
+            document.getElementById('sidebar-overlay').classList.toggle('hidden');
+        };
+
+        document.getElementById('sidebar-overlay').onclick = closeMobileMenu;
+
+        window.onscroll = () => {
+            let current = "";
+            const sections = document.querySelectorAll('section');
+            sections.forEach(s => {
+                if (pageYOffset >= s.offsetTop - 150) current = s.getAttribute('id');
+            });
+            document.querySelectorAll('.sidebar-link').forEach(l => {
+                l.classList.remove('sidebar-link-active');
+                if (l.getAttribute('href') === `#${current}`) l.classList.add('sidebar-link-active');
+            });
+        };
+
+        renderNav();
+    </script>
+</body>
+</html>
